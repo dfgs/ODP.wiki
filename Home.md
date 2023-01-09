@@ -117,19 +117,19 @@ L'outils propose des statiques globales. Cela peut être utile pour identifier s
 ![Statistiques](wiki17.png)
 
 
-## SBC configuration
+## Configuration du SBC
 
 Voici comment configurer le SBC afin de collecter les rapports de media.
 
 Naviguer dans le menu `Troubleshoot`, puis `Logging Settings`. Il faut alors renseigner les paramètre ci dessous (remplacer l'IP par votre serveur syslog).
 
-![Configuration SBC](wiki20.png)
+![Configuration du SBC](wiki20.png)
 
 Naviguer ensuite dans le menu `Troubleshoot`, puis `Call Detail Record Settings`. Il faut alors renseigner les paramètre ci dessous (utiliser la même IP que précédemment).
 
-![Configuration SBC](wiki21.png)
+![Configuration du SBC](wiki21.png)
 
-![Configuration SBC](wiki22.png)
+![Configuration du SBC](wiki22.png)
 
 Penser à sauvegarder la configuration en cliquant sur le bouton `Save`.
 
