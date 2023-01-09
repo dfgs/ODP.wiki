@@ -1,81 +1,136 @@
-# Welcome to the ODP wiki!
+# Bienvenue sur le wiki d'ODP !
 
-## Installation guide
+## Guide d'installation
 
-Double click on exe or msi file in order to run installation process  
+Double cliquer sur le fichier exe ou msi pour lancer le processus d'installation
 
 ![Setup files](wiki1.png)
 
-Click on `Next` button  
+Cliquer sur le bouton `Suivant`  
 
-![Step 1](/wiki2.png)
+![Step 1](wiki2.png)
 
-Choose an installation folder, then click on `Next` button  
+Choisir le dossier d'installation, puis cliquer sur le bouton `Suivant`  
 
-![Step 2](/wiki3.png)
+![Step 2](wiki3.png)
 
-Click on `Next` button in order to start installation  
+Cliquer sur le bouton `Suivant` pour démarrer l'installation
 
-![Step 3](/wiki4.png)
+![Step 3](wiki4.png)
 
-Click on `Close` button  to finish installation  
+Cliquer sur le bouton `Fermer` button pour terminer l'installation  
 
-![Step 4](/wiki5.png)
+![Step 4](wiki5.png)
 
-## User guide
+## Guide d'utilisation
 
-### Toolbar
+### Barre d'outils
 
-Toolbar gives you access to the functions below:
-1. Create empty new projet
-2. Open an existing project
-3. Save current project
-4. Save current project as
-5. Close current project
-6. Add syslog file to current project
-7. Find a session and/or a call
-8. Open help window
+La barre d'outils vous donne accès aux fonctionalités de l'outils:
+1. Créer un nouveau projet vide
+2. Ouvrir un projet existant
+3. Sauvegarde le projet actif
+4. Sauvegarde le projet actif sous un autre nom
+5. Fermer le projet actif
+6. Ajouter un fichier syslog au projet actif
+7. Rechercher une session ou un appel
+8. Ouvrir la fenêtre d'aide
 
-![Toolbar](/wiki6.png)
+![Barre d'outils](wiki6.png)
 
-### Create a new projet and add syslog file  
+### Créer un nouveau projet et ajouter un fichier syslog  
 ---  
 
-Click on `New project` button in order to create empty new project  
+Cliquer sur le bouton `New project` afin de créer un nouveau projet vide  
 
-![New project](/wiki7.png)
+![Nouveau projet](wiki7.png)
 
-New project is now active, click on  `Add file` button in order to import syslog file  
+Le nouveau projet et maintenant actif, cliquer sur le bouton  `Add file` afin d'importer un fichier syslog  
 
-![Add syslog file](/wiki8.png)
+![Importer fichier syslog](wiki8.png)
 
-Browse and select syslog file you want to import. Click on `Open` button in order to validate your choice  
+Naviguer jusqu'au fichier syslog à importer. Cliquer sur le bouton `Ouvrir` pour valider votre selection
+  
 ```
-Note: you can select and open several files in the same time
+Note: Il est possible d'importer plusieurs fichiers simultanément
 ```
 
-![Select syslog file](/wiki9.png)
+![Choisir un fichier syslog](wiki9.png)
 
-### Inspect SIP sessions
+### Diagnostic des sessions SIP
 ---  
 
-You can see SIP sessions in the main tab page. All sessions have an unique ID, wich can be correlated with syslog viewer.
-On the left, colored bullet shows global quality of this session.
+Vous pouvez voir les sessions SIP dans l'onglet principal. Toutes les sessions ont un ID unique qui peut être corrélé dans syslog viewer.
+Dans la colonne de gauche, la puce colorée indique la qualité globale de cette session.  
 
-![Session list from ODP](/wiki10.png)
-![Session list from syslog viewer](/wiki11.png)
+![Liste des sessions ODP](wiki10.png)
+![Liste des sessions syslog viewer](wiki11.png)
 
-If you select a SIP session, you can see call dialogs in the bottom page. In this example, we can see two dialogs:
-- The first one with Call-ID 3c0209ae60a04a42 has bad quality (red bullet)
-- The second one with Call-ID 38252215110122022225754@10.0.2.11 has good quality (green bullet)
+En selectionnant une session SIP, il est possible de voir les dialogues SIP dans le volet du bas. Dans cet exemple il y a deux dialogues:
+- Le premier avec le Call-ID 3c0209ae60a04a42 est de mauvaise qualité (puce rouge)
+- Le second avec le Call-ID 38252215110122022225754@10.0.2.11 est de bonne qualité (puce verte)
 
-![Session list from syslog viewer](/wiki12.png)
+```
+Note: Il est possible de corréler les Calls-ID avec ceux trouvés dans syslog viewer ou bien les traces du PABX
+```
 
-So we can see that an issue is located on the LAN side. You can select first dialog in order to check media reports.
+![Liste de dialogues](wiki12.png)
 
-A SIP dialog can contain one or several media reports. In the example below you can see that issue is due to packet loss percentage. You can also check used IPs, ports, and codecs for each media report.
+On peut donc conclure que l'incident est situé du côté LAN (grâce à colonne qui indique l'interface SIP, et l'IP group du SBC). Il faut alors selectionner le premier dialog pour inspecter les rapports media associés.
 
-![Media reports](/wiki13.png)
+Un dialogue SIP peut contenir un ou plusieurs rapports media. Dans l'exemple suivant, on peut voir que l'incident est dû au pourcentage de perte de paquets. Il est aussi possible de vérifier les adresses IP utilisées, les ports, ou bien les codecs de chaque rapport.
+
+![Rapports media](wiki13.png)
+
+### Rechercher un appel ou une session
+---  
+
+Le bouton de recherche vous permet de retrouver un appel en fonction de différents critères (ex l'ID de la session, du Call-Id, le numéro composé...) 
+
+Cliquer sur le bouton `Find`
+
+![Recherche](wiki19.png)
+
+Dans l'exemple ci dessous, on désire trouver l'appel avec le Call-ID 3c0209ae60a04a42
+![Recherche](wiki18.png)
+
+Vous pouvez cliquer sur les boutons `Find previous` et `Find next` pour naviguer entre les différents résultats de recherche.
+
+### Sauvegarder le projet
+---  
+
+Il est possible de sauvegarder le projet au format XML pour pouvoir l'utiliser plus tard. Cliquer sur le bouton `Save` or `Save as`
+
+![Sauver le projet](wiki14.png)
+
+Naviguer jusqu'à l'emplacement de sauvegarde, spécifier un nom, puis cliquer sur le bouton `Save`
+
+![Sauver le projet](wiki15.png)
+
+### Statistiques globales
+---
+
+L'outils propose des statiques globales. Cela peut être utile pour identifier si les appels dégradés sont toujours associés à une interface particulière, ou la nature générale des incidents. Les informations sont visibles dans l'onglet `Charts`
+
+![Statistiques](wiki16.png)
+
+![Statistiques](wiki17.png)
+
 
 ## SBC configuration
 
+Voici comment configurer le SBC afin de collecter les rapports de media.
+
+Naviguer dans le menu `Troubleshoot`, puis `Logging Settings`. Il faut alors renseigner les paramètre ci dessous (remplacer l'IP par votre serveur syslog).
+
+![Configuration SBC](wiki20.png)
+
+Naviguer ensuite dans le menu `Troubleshoot`, puis `Call Detail Record Settings`. Il faut alors renseigner les paramètre ci dessous (utiliser la même IP que précédemment).
+
+![Configuration SBC](wiki21.png)
+
+![Configuration SBC](wiki22.png)
+
+Penser à sauvegarder la configuration en cliquant sur le bouton `Save`.
+
+![Configuration SBC](wiki23.png)
