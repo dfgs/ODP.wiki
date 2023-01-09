@@ -4,7 +4,7 @@
 
 Double click on exe or msi file in order to run installation process  
 
-![Setup files](/wiki1.png)
+![Setup files](wiki1.png)
 
 Click on `Next` button  
 
