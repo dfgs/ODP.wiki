@@ -134,3 +134,16 @@ Naviguer ensuite dans le menu `Troubleshoot`, puis `Call Detail Record Settings`
 Penser à sauvegarder la configuration en cliquant sur le bouton `Save`.
 
 ![Configuration SBC](wiki23.png)
+
+## Support
+
+Si vous rencontrez un bug sur l'outils, merci de m'envoyer:
+
+1. Une capture d'écran de l'erreur rencontrée (si applicable)
+2. Le(s) fichier(s) syslog utilisé(s)
+3. Une description des étapes réalisées pour reproduire l'incident
+4. Le fichier de log présent dans le dossier `%appdata%\ODP`
+
+![Configuration SBC](wiki24.png)
+
+![Configuration SBC](wiki25.png)
