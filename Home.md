@@ -77,7 +77,15 @@ Note: Il est possible de corréler les Calls-ID avec ceux trouvés dans syslog v
 ![Liste de dialogues](wiki12.png)
 
 On peut donc conclure que l'incident est situé du côté LAN (grâce à colonne qui indique l'interface SIP, et l'IP group du SBC). Il faut alors selectionner le premier dialog pour inspecter les rapports media associés.
-
+```
+Note: La qualité de l'appel est déterminée selon les critères ci dessous:
+- Si les pertes de paquets >=1 %: Mauvaise qualité
+- Si la gigue >=30ms: Mauvaise qualité
+- Si le délais >=250ms: Mauvaise qualité
+- Si la gigue >=20ms: Qualité moyenne
+- Si le délais >=150ms: Qualité moyenne
+- Sinon: Bonne qualité
+```
 Un dialogue SIP peut contenir un ou plusieurs rapports media. Dans l'exemple suivant, on peut voir que l'incident est dû au pourcentage de perte de paquets. Il est aussi possible de vérifier les adresses IP utilisées, les ports, ou bien les codecs de chaque rapport.
 
 ![Rapports media](wiki13.png)
