@@ -104,6 +104,28 @@ Dans l'exemple ci dessous, on désire trouver l'appel avec le Call-ID 3c0209ae60
 
 Vous pouvez cliquer sur les boutons `Find previous` et `Find next` pour naviguer entre les différents résultats de recherche.
 
+### Filter les sessions
+---
+
+L'outils vous permet de filtrer les sessions affichées en fonction de certains critères:
+- La qualité globale de la session
+- L'IP Group de l'appel
+- L'interface SIP utilisée dans l'appel
+- Les métriques de l'appel
+
+Par exemple, pour filtrer les sessions par leur qualité globale, cliquer sur les différentes options pour les activer ou les désactiver.
+Le lien `All` et `None` permettent respectivement de tout activer ou tout désactiver.
+
+![Filtrer](wiki26.png)
+
+Pour filtrer en fonction des métriques de l'appel, il faut choisir les valeurs désirées dans les menus déroulants.
+
+![Filtrer](wiki28.png)
+
+Il faut ensuite cliquer sur le bouton `Apply` pour mettre à jour l'affichage.
+
+![Filtrer](wiki27.png)
+
 ### Sauvegarder le projet
 ---  
 
@@ -124,6 +146,9 @@ L'outils propose des statiques globales. Cela peut être utile pour identifier s
 
 ![Statistiques](wiki17.png)
 
+Si le graphique est trop petit, il est possible de cliquer sur le bouton dans le coin en haut à droite pour l'agrandir
+
+![Statistiques](wiki29.png)
 
 ## Configuration du SBC
 
@@ -152,6 +177,6 @@ Si vous rencontrez un bug sur l'outils, merci de m'envoyer:
 3. Une description des étapes réalisées pour reproduire l'incident
 4. Le fichier de log présent dans le dossier `%appdata%\ODP`
 
-![Configuration SBC](wiki24.png)
+![Support](wiki24.png)
 
-![Configuration SBC](wiki25.png)
+![Support](wiki25.png)
