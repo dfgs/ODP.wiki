@@ -137,10 +137,10 @@ Naviguer jusqu'à l'emplacement de sauvegarde, spécifier un nom, puis cliquer s
 
 ![Sauver le projet](wiki15.png)
 
-### Statistiques globales
+### Statistiques basées sur les CDR
 ---
 
-L'outils propose des statiques globales. Cela peut être utile pour identifier si les appels dégradés sont toujours associés à une interface particulière, ou la nature générale des incidents. Les informations sont visibles dans l'onglet `Charts`
+L'outils propose des statiques basées sur les CDR. Cela peut être utile pour identifier si les appels dégradés sont toujours associés à une interface particulière, ou la nature générale des incidents. Les informations sont visibles dans l'onglet `Charts`
 
 ![Statistiques](wiki16.png)
 
@@ -149,6 +149,15 @@ L'outils propose des statiques globales. Cela peut être utile pour identifier s
 Si le graphique est trop petit, il est possible de cliquer sur le bouton dans le coin en haut à droite pour l'agrandir
 
 ![Statistiques](wiki29.png)
+
+### Statistiques basées sur les pertes de paquet
+---
+
+L'outils propose des statiques globales basées sur les pertes de paquet. Ces statistiques ne peuvent pas êtres associées à un appel en particulier. Les informations sont visibles dans l'onglet `Packet loss reports->Charts`
+
+![Statistiques](wiki30.png)
+
+
 
 ## Configuration du SBC
 
@@ -169,6 +178,8 @@ Penser à sauvegarder la configuration en cliquant sur le bouton `Save`.
 ![Configuration SBC](wiki23.png)
 
 ## Support
+
+> Attention, avant la version 7.40A.250.908 un bug impacte les statistiques de latence. N'oubliez pas de mettre à jour le SBC en cas de soucis.
 
 Si vous rencontrez un bug sur l'outils, merci de m'envoyer:
 
